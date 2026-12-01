@@ -18,7 +18,7 @@ import { products } from '../../data/products';
       <div class="grid grid--catalog product-catalog-grid">
         {categories.map((c) => (
           <a class="card card--link c-card" href={'/san-pham/danh-muc/' + c.slug + '/'}>
-            <div class="media"><span class="pill pill--yellow">{c.count} mẫu tham khảo</span><Scene scene={c.scene} ink={c.ink} label={c.sample} /></div>
+            <div class="media"><span class="pill pill--accent">{c.count} mẫu tham khảo</span><Scene scene={c.scene} ink={c.ink} label={c.sample} /></div>
             <div class="c-body">
               <h2 class="h3" style="font-size: 20px">{c.name}</h2>
               <p class="c-desc">{c.desc}</p>

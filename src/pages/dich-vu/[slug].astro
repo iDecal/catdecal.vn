@@ -1,5 +1,4 @@
 ---
-import ContactIcon from '../../components/ContactIcon.astro';
 import Layout from '../../layouts/Layout.astro';
 import Scene from '../../components/Scene.astro';
 import services from '../../data/services.json';
@@ -22,8 +21,8 @@ const process = [
         <h1 style="max-width: 16ch">{service.name}</h1>
         <p class="lead">{service.short} Gửi file hoặc mô tả mong muốn để được kiểm tra và xác nhận phương án gia công phù hợp.</p>
         <div class="row">
-          <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá <span aria-hidden="true">↗</span></a>
-          <a class="btn btn--ghost" href="tel:0866077040"><ContactIcon name="phone" /> Gọi 0866 077 040</a>
+          <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá</a>
+          <a class="btn btn--ghost" href="tel:0866077040">Gọi 0866 077 040</a>
         </div>
       </div>
       <div class="frame"><Scene scene={service.scene} ink={service.ink} label={service.sample} /></div>
@@ -34,9 +33,8 @@ const process = [
     <div class="wrap">
       <div class="sec-head"><div><span class="eyebrow">Hình mẫu ứng dụng</span><h2 class="h2">Dịch vụ này phù hợp để làm gì?</h2></div></div>
       <div class="grid grid--3">
-        {service.examples.map((e, i) => (
+        {service.examples.map((e) => (
           <div class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
-            <span class="num-badge" style="position: static; align-self: flex-start">0{i + 1}</span>
             <h3 class="h3">{e}</h3>
             <p class="muted" style="font-size: 15px; line-height: 1.75">Mẫu ứng dụng tham khảo; có thể điều chỉnh theo file và kích thước thực tế của khách.</p>
           </div>
@@ -62,7 +60,7 @@ const process = [
     <div class="wrap stack stack-6" style="gap: 56px">
       <div class="cta-band">
         <div class="copy"><h2>Cần cắt decal theo kích thước riêng?</h2><p>Gửi file để nhận tư vấn và báo giá phù hợp với yêu cầu của bạn.</p></div>
-        <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi yêu cầu báo giá <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi yêu cầu báo giá</a>
       </div>
       <div class="stack stack-4">
         <span class="eyebrow">Dịch vụ khác</span>

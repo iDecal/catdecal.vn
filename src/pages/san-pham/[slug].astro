@@ -1,5 +1,4 @@
 ---
-import ContactIcon from '../../components/ContactIcon.astro';
 import Layout from '../../layouts/Layout.astro';
 import Scene from '../../components/Scene.astro';
 import categories from '../../data/categories.json';
@@ -104,8 +103,8 @@ const initialSale = product.salePercent ? Math.round(initialPrice * (100-product
           <div class="summary"><b>Bạn đã chọn:</b> <span id="p-summary">{summary}</span></div>
 
           <div class="row">
-            <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi yêu cầu đặt hàng <span aria-hidden="true">↗</span></a>
-            <a class="btn btn--ghost" href="tel:0866077040"><ContactIcon name="phone" /> Gọi 0866 077 040</a>
+            <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi yêu cầu đặt hàng</a>
+            <a class="btn btn--ghost" href="tel:0866077040">Gọi 0866 077 040</a>
           </div>
           <ul class="assure">
             <li>Duyệt mẫu trước khi cắt</li>
@@ -134,7 +133,7 @@ const initialSale = product.salePercent ? Math.round(initialPrice * (100-product
           {uses.map((u) => (<span>{u}</span>))}
         </div>
         <p class="muted" style="line-height: 1.8">Cần đổi nội dung chữ, đổi font hoặc kích thước riêng? Gửi yêu cầu, bên mình chỉnh mẫu và báo giá trước khi cắt.</p>
-        <div><a class="link-arrow" href="/dich-vu/#yeu-cau">Gửi yêu cầu chỉnh mẫu →</a></div>
+        <div><a class="link-arrow" href="/dich-vu/#yeu-cau">Gửi yêu cầu chỉnh mẫu</a></div>
       </div>
     </div>
   </section>
@@ -144,7 +143,7 @@ const initialSale = product.salePercent ? Math.round(initialPrice * (100-product
     <div class="wrap">
       <div class="sec-head">
         <div><span class="eyebrow">Gợi ý thêm</span><h2 class="h2">Sản phẩm liên quan</h2></div>
-        <a class="link-arrow" href="/san-pham/">Xem tất cả danh mục →</a>
+        <a class="link-arrow" href="/san-pham/">Xem tất cả danh mục</a>
       </div>
       <div class="grid grid--3 related-product-grid">
         {related.map((r) => (<>
@@ -153,7 +152,7 @@ const initialSale = product.salePercent ? Math.round(initialPrice * (100-product
             <div class="p-body">
               <h3>{r.name}</h3>
               <p class="p-desc">{r.desc}</p>
-              <div class="p-foot"><span>Xem chi tiết</span><span class="p-go" aria-hidden="true">→</span></div>
+              <div class="p-foot"><span>Xem chi tiết</span></div>
             </div>
           </a>
         </>))}

@@ -1,14 +1,13 @@
 ---
-import ContactIcon from './ContactIcon.astro';
 interface Props { active?: string }
 const { active = '' } = Astro.props;
 const links = [
-  { id: 'home', href: '/', label: 'Trang chủ', icon: 'house' },
-  { id: 'service', href: '/dich-vu/', label: 'Dịch vụ', icon: 'scissors' },
-  { id: 'products', href: '/san-pham/', label: 'Sản phẩm', icon: 'grid' },
-  { id: 'materials', href: '/vat-lieu/', label: 'Vật liệu', icon: 'layers' },
-  { id: 'blog', href: '/blog/', label: 'Hướng dẫn', icon: 'book' },
-  { id: 'contact', href: '/lien-he/', label: 'Liên hệ', icon: 'phone' }
+  { id: 'home', href: '/', label: 'Trang chủ' },
+  { id: 'service', href: '/dich-vu/', label: 'Dịch vụ' },
+  { id: 'products', href: '/san-pham/', label: 'Sản phẩm' },
+  { id: 'materials', href: '/vat-lieu/', label: 'Vật liệu' },
+  { id: 'blog', href: '/blog/', label: 'Hướng dẫn' },
+  { id: 'contact', href: '/lien-he/', label: 'Liên hệ' }
 ];
 ---
 <header class="site-header">
@@ -20,29 +19,21 @@ const links = [
     <nav class="desktop-nav" aria-label="Điều hướng chính">
       {links.map(l => <a href={l.href} aria-current={active === l.id ? 'page' : undefined}>{l.label}</a>)}
     </nav>
-    <a href="/dich-vu/#yeu-cau" class="btn btn--primary header-cta">Gửi file báo giá <span aria-hidden="true">↗</span></a>
+    <a href="/dich-vu/#yeu-cau" class="btn btn--primary header-cta">Gửi file báo giá</a>
     <button class="menu-toggle" type="button" aria-label="Mở menu" aria-controls="mobile-navigation" aria-expanded="false" data-menu-toggle>
-      <svg class="menu-open-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      <svg class="menu-close-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      <svg aria-hidden="true" class="menu-open-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg aria-hidden="true" class="menu-close-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
       <span>Menu</span>
     </button>
   </div>
   <nav id="mobile-navigation" class="mobile-navigation" aria-label="Menu trên điện thoại" hidden>
     <div class="mobile-nav-links">
       {links.map(l => <a href={l.href} aria-current={active === l.id ? 'page' : undefined}>
-        <span class="mobile-nav-icon" aria-hidden="true">
-          {l.icon === 'house' && <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg>}
-          {l.icon === 'scissors' && <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><path d="m8 8 12 12M8 16 20 4"/></svg>}
-          {l.icon === 'grid' && <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>}
-          {l.icon === 'layers' && <svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>}
-          {l.icon === 'book' && <svg viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1ZM12 6v14"/></svg>}
-          {l.icon === 'phone' && <svg viewBox="0 0 24 24"><path d="M6 3h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c0 2-2 3-4 3C9 22 2 15 2 6c0-2 2-3 4-3Z"/></svg>}
-        </span><span>{l.label}</span><span class="mobile-nav-chevron" aria-hidden="true">›</span>
+        {l.label}
       </a>)}
     </div>
-    <a class="btn btn--primary mobile-quote" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá <span aria-hidden="true">↗</span></a>
-    <div class="mobile-contact"><a href="tel:0866077040"><ContactIcon name="phone" /> 0866 077 040</a><a href="mailto:xinchao@catdecal.vn"><ContactIcon name="mail" /> xinchao@catdecal.vn</a></div>
-    <div class="mobile-social"><span>Chia sẻ:</span><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcatdecal.vn" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="mailto:?subject=CatDecal.vn&amp;body=https%3A%2F%2Fcatdecal.vn">Email ↗</a></div>
+    <a class="btn btn--primary mobile-quote" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá</a>
+    <div class="mobile-contact"><a href="tel:0866077040">0866 077 040</a><a href="mailto:xinchao@catdecal.vn">xinchao@catdecal.vn</a></div>
   </nav>
 </header>
 <script>

@@ -1,5 +1,4 @@
 ---
-import ContactIcon from '../components/ContactIcon.astro';
 import Layout from '../layouts/Layout.astro';
 import Scene from '../components/Scene.astro';
 import services from '../data/services.json';
@@ -22,7 +21,7 @@ const faqs = [
       <span class="eyebrow">Dịch vụ</span>
       <h1 style="max-width: 20ch">Cắt decal theo yêu cầu: gửi file, nhận decal đã cắt.</h1>
       <p class="lead">Chọn file thiết kế của bạn, cho biết chất liệu, kích thước và số lượng. Bên mình báo giá, gửi mẫu duyệt rồi mới cắt. Mỗi đơn đều có lớp định hình để bạn dán dễ.</p>
-      <div class="row"><a class="btn btn--primary" href="#yeu-cau">Gửi yêu cầu báo giá <span aria-hidden="true">↓</span></a><a class="btn btn--ghost" href="tel:0866077040"><ContactIcon name="phone" /> Gọi 0866 077 040</a></div>
+      <div class="row"><a class="btn btn--primary" href="#yeu-cau">Gửi yêu cầu báo giá</a><a class="btn btn--ghost" href="tel:0866077040">Gọi 0866 077 040</a></div>
     </div>
   </header>
 
@@ -36,13 +35,13 @@ const faqs = [
         </div>
       </div>
       <div class="grid grid--catalog">
-        {services.map((s, i) => (
+        {services.map((s) => (
           <a class="card card--link c-card service-card" href={'/dich-vu/' + s.slug + '/'}>
-            <div class="media"><span class="num-badge">0{i + 1}</span><Scene scene={s.scene} ink={s.ink} label={s.sample} /></div>
+            <div class="media"><Scene scene={s.scene} ink={s.ink} label={s.sample} /></div>
             <div class="c-body">
               <h3>{s.name}</h3>
               <p class="c-desc">{s.short}</p>
-              <div class="c-foot"><span>Xem hình mẫu & chi tiết dịch vụ</span><span class="c-go" aria-hidden="true">↗</span></div>
+              <div class="c-foot"><span>Xem hình mẫu & chi tiết dịch vụ</span></div>
             </div>
           </a>
         ))}
@@ -65,7 +64,6 @@ const faqs = [
           <div class="form-section">
             <div class="form-title"><i>1</i>Chọn file thiết kế</div>
             <label for="f-file" id="drop" class="dropzone">
-              <span class="up" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 36 36"><path d="M18 24 V8 M11 14 L18 7 L25 14" stroke="#18150F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><path d="M6 22 V28 Q6 30 8 30 H28 Q30 30 30 28 V22" stroke="#18150F" stroke-width="3" fill="none" stroke-linecap="round"></path></svg></span>
               <b>Bấm để chọn file hoặc kéo thả vào đây</b>
               <small>AI, SVG, PDF, CDR, EPS, DXF, PNG, JPG · tối đa 5 file, mỗi file 20 MB</small>
               <input id="f-file" type="file" multiple accept=".ai,.svg,.pdf,.cdr,.eps,.dxf,.png,.jpg,.jpeg" />
@@ -80,7 +78,7 @@ const faqs = [
               <div class="field"><label for="s-ten">Họ tên</label><input id="s-ten" class="input" type="text" autocomplete="name" /></div>
               <div class="field"><label for="s-sdt">Số điện thoại / Zalo</label><input id="s-sdt" class="input" type="text" inputmode="tel" autocomplete="tel" /></div>
               <div class="field">
-                <label for="s-cl"><span>Chất liệu</span><a href="/vat-lieu/">Xem các loại vật liệu →</a></label>
+                <label for="s-cl"><span>Chất liệu</span><a href="/vat-lieu/">Xem các loại vật liệu</a></label>
                 <select id="s-cl" class="select">
                   <option>Decal màu trơn</option>
                   <option>Decal ánh kim</option>
@@ -105,7 +103,7 @@ const faqs = [
             <label style="font-size:12px;display:none" aria-hidden="true">Để trống trường này<input id="s-website" tabindex="-1" autocomplete="off" /></label>
             <div class="row">
               <button type="button" id="btn-upload" class="btn btn--dark">Gửi báo giá kèm file</button>
-              <button type="button" id="btn-mail" class="btn btn--primary"><ContactIcon name="mail" /> Gửi yêu cầu qua email</button>
+              <button type="button" id="btn-mail" class="btn btn--primary">Gửi yêu cầu qua email</button>
               <button type="button" id="btn-copy" class="btn btn--ghost">Sao chép nội dung gửi Zalo</button>
             </div>
             <div id="f-status" class="status" hidden role="status"></div>

@@ -22,7 +22,7 @@ import { products } from '../../data/products';
             <div class="c-body">
               <h2 class="h3" style="font-size: 20px">{c.name}</h2>
               <p class="c-desc">{c.desc}</p>
-              <div class="c-foot"><span>Xem tất cả mẫu</span><span class="c-go" aria-hidden="true">→</span></div>
+              <div class="c-foot"><span>Xem tất cả mẫu</span></div>
             </div>
           </a>
         ))}
@@ -41,7 +41,7 @@ import { products } from '../../data/products';
       <div id="all-products" class="grid grid--4 product-list-grid">
         {products.map(p => <a href={p.href} class="card card--link p-card" data-category={p.cat} data-name={p.name.toLocaleLowerCase('vi-VN')} data-featured={String(p.featured)} data-sale={String(p.salePercent > 0)}>
           <div class="media"><Scene scene={p.scene} ink={p.ink} label={p.sample} />{p.salePercent > 0 && <span class="product-badge product-badge--sale card-badge">−{p.salePercent}%</span>}{p.featured && <span class="product-badge product-badge--featured card-badge card-badge--second">Nổi bật</span>}</div>
-          <div class="p-body"><h3>{p.name}</h3><p class="catalog-price">Từ {new Intl.NumberFormat('vi-VN').format(Math.round(p.samplePrices[0] * (100-p.salePercent)/100/1000)*1000)} ₫ <small>· Giá mẫu</small></p><div class="p-foot"><span>Xem chi tiết</span><span class="p-go" aria-hidden="true">→</span></div></div>
+          <div class="p-body"><h3>{p.name}</h3><p class="catalog-price">Từ {new Intl.NumberFormat('vi-VN').format(Math.round(p.samplePrices[0] * (100-p.salePercent)/100/1000)*1000)} ₫ <small>· Giá mẫu</small></p><div class="p-foot"><span>Xem chi tiết</span></div></div>
         </a>)}
       </div>
     </div>

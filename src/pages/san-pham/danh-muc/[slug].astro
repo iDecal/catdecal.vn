@@ -25,7 +25,7 @@ const others = categories.filter((c) => c.slug !== category.slug);
     <div class="wrap">
       <div class="category-products-heading">
         <h2>Danh sách sản phẩm</h2>
-        <button type="button" class="category-filter-toggle" aria-expanded="false" aria-controls="category-filters"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg> Bộ lọc</button>
+        <button type="button" class="category-filter-toggle" aria-expanded="false" aria-controls="category-filters">Bộ lọc</button>
       </div>
       <div class="catalog-toolbar category-filters" id="category-filters" data-product-filter>
         <label class="filter-field">Tìm mẫu <input id="catalog-search" type="search" placeholder="Tên mẫu decal..." aria-label="Tìm sản phẩm" /></label>
@@ -40,7 +40,7 @@ const others = categories.filter((c) => c.slug !== category.slug);
             <div class="p-body">
               <h3>{p.name}</h3>
               <p class="p-desc">{p.desc}</p><p class="catalog-price">Từ {new Intl.NumberFormat('vi-VN').format(Math.round(p.samplePrices[0] * (100-p.salePercent)/100/1000)*1000)} ₫ <small>· Giá mẫu</small></p>
-              <div class="p-foot"><span>Xem mẫu & lựa chọn</span><span class="p-go" aria-hidden="true">→</span></div>
+              <div class="p-foot"><span>Xem mẫu & lựa chọn</span></div>
             </div>
           </a>
         ))}
@@ -52,7 +52,7 @@ const others = categories.filter((c) => c.slug !== category.slug);
     <div class="wrap stack stack-6" style="gap: 48px">
       <div class="aside-note">
         <div><b style="font-size: 18px">Không tìm thấy nội dung phù hợp?</b><p style="margin-top: 4px">CatDecal nhận cắt theo thiết kế riêng của bạn.</p></div>
-        <a class="btn btn--dark" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--dark" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá</a>
       </div>
       <div>
         <div class="sec-head" style="margin-bottom: 24px"><div><span class="eyebrow">Danh mục khác</span></div></div>

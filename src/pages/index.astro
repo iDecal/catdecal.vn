@@ -23,7 +23,7 @@ const steps = [
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1 class="h1">Cắt decal theo yêu cầu</h1>
+        <h1 class="h1">Cắt decal <span>theo yêu cầu</span></h1>
         <p class="lead">Cắt chữ, logo và tem decal theo file hoặc ý tưởng của bạn. Gia công tại TP.HCM, giao hàng toàn quốc.</p>
         <div class="row">
           <a class="btn btn--primary" href="/dich-vu/#yeu-cau">Gửi file nhận báo giá</a>
@@ -31,7 +31,7 @@ const steps = [
         </div>
       </div>
       <div class="hero-art">
-        <Scene scene="kinh" ink="#FFFFFF" label="MỞ CỬA" />
+        <img src={encodeURI('/images/services/Decal cắt chữ GOODLIFE.jpg')} width="1080" height="1076" fetchpriority="high" alt="Decal cắt chữ Goodlife trên lớp định hình" />
       </div>
     </div>
   </section>
@@ -58,7 +58,7 @@ const steps = [
       </div>
       <div class="grid grid--4">
         {servicesData.map((s) => (
-          <a class="card card--link c-card service-card" href={'/dich-vu/' + s.slug + '/'}>
+          <a class="card card--link c-card service-card" data-tone={s.tone} href={'/dich-vu/' + s.slug + '/'}>
             <div class="media"><Scene scene={s.scene} ink={s.ink} label={s.sample} /></div>
             <div class="c-body">
               <h3>{s.name}</h3>

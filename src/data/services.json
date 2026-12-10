@@ -1,6 +1,7 @@
 [
   {
     "slug": "cat-decal-theo-file",
+    "tone": "cyan",
     "name": "Cắt decal theo file thiết kế",
     "short": "Gia công decal từ file AI, CDR, SVG, PDF theo kích thước và số lượng yêu cầu.",
     "sample": "AI · SVG",
@@ -15,6 +16,7 @@
   },
   {
     "slug": "cat-decal-chu-logo",
+    "tone": "purple",
     "name": "Cắt decal chữ và logo",
     "short": "Cắt chữ cửa hàng, logo thương hiệu, nội dung riêng trên nhiều bề mặt.",
     "sample": "LOGO",
@@ -29,6 +31,7 @@
   },
   {
     "slug": "cat-decal-dan-kinh",
+    "tone": "lime",
     "name": "Cắt decal dán kính",
     "short": "Decal mờ, decal màu và họa tiết riêng cho cửa kính, vách văn phòng.",
     "sample": "OFFICE",
@@ -43,6 +46,7 @@
   },
   {
     "slug": "cat-decal-tem-nhan",
+    "tone": "red",
     "name": "Cắt decal tem nhãn theo yêu cầu",
     "short": "Cắt tem chữ, ký hiệu và hình dạng riêng theo số lượng cần sản xuất.",
     "sample": "TEM",

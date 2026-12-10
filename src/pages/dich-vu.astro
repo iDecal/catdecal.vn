@@ -36,7 +36,7 @@ const faqs = [
       </div>
       <div class="grid grid--catalog">
         {services.map((s) => (
-          <a class="card card--link c-card service-card" href={'/dich-vu/' + s.slug + '/'}>
+          <a class="card card--link c-card service-card" data-tone={s.tone} href={'/dich-vu/' + s.slug + '/'}>
             <div class="media"><Scene scene={s.scene} ink={s.ink} label={s.sample} /></div>
             <div class="c-body">
               <h3>{s.name}</h3>

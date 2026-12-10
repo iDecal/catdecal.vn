@@ -16,12 +16,24 @@ const faqs = [
 ---
 <Layout title="Cắt decal theo yêu cầu: gửi file nhận báo giá | CatDecal.vn" description="Gửi file thiết kế, chọn chất liệu, kích thước và số lượng. Nhận báo giá và mẫu duyệt trước khi cắt." active="service">
 
-  <header class="page-hero">
+  <header class="page-hero service-hero">
     <div class="wrap">
-      <span class="eyebrow">Dịch vụ</span>
-      <h1 style="max-width: 20ch">Cắt decal theo yêu cầu: gửi file, nhận decal đã cắt.</h1>
-      <p class="lead">Chọn file thiết kế của bạn, cho biết chất liệu, kích thước và số lượng. Bên mình báo giá, gửi mẫu duyệt rồi mới cắt. Mỗi đơn đều có lớp định hình để bạn dán dễ.</p>
-      <div class="row"><a class="btn btn--primary" href="#yeu-cau">Gửi yêu cầu báo giá</a><a class="btn btn--ghost" href="tel:0866077040">Gọi 0866 077 040</a></div>
+      <div class="service-hero-copy">
+        <h1>Cắt decal theo yêu cầu</h1>
+        <p class="lead">Cắt chữ, logo, tem nhãn và họa tiết dán kính. Bạn nhận báo giá và duyệt mẫu trước khi sản xuất. Thành phẩm có lớp định hình để dán dễ hơn.</p>
+        <div class="row">
+          <a class="btn btn--primary" href="#yeu-cau">Gửi file nhận báo giá</a>
+          <a class="btn btn--ghost" href="tel:0866077040">Gọi 0866 077 040</a>
+        </div>
+      </div>
+      <aside class="quote-prep" aria-labelledby="quote-prep-heading">
+        <h2 id="quote-prep-heading">Thông tin để báo giá</h2>
+        <dl>
+          <div><dt>Nội dung cắt</dt><dd>File thiết kế hoặc mô tả ý tưởng.</dd></div>
+          <div><dt>Kích thước và số lượng</dt><dd>Chiều rộng, chiều cao và số lượng cần cắt.</dd></div>
+          <div><dt>Chất liệu và màu</dt><dd>Chọn theo nhu cầu hoặc ghi rõ nếu cần tư vấn.</dd></div>
+        </dl>
+      </aside>
     </div>
   </header>
 
@@ -29,19 +41,18 @@ const faqs = [
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow">Dịch vụ gia công</span>
-          <h2 class="h2">Chọn giải pháp phù hợp với nhu cầu</h2>
-          <p>Từ file thiết kế đến chữ dán kính, logo và tem nhãn — CatDecal hỗ trợ kiểm tra file, tư vấn vật liệu, sản xuất tại TP.HCM và giao hàng toàn quốc.</p>
+          <h2 class="h2">Các dịch vụ cắt decal</h2>
+          <p>Chọn nhóm dịch vụ để xem mẫu và thông tin gia công.</p>
         </div>
       </div>
-      <div class="grid grid--catalog">
+      <div class="grid grid--4">
         {services.map((s) => (
           <a class="card card--link c-card service-card" data-tone={s.tone} href={'/dich-vu/' + s.slug + '/'}>
             <div class="media"><Scene scene={s.scene} ink={s.ink} label={s.sample} /></div>
             <div class="c-body">
               <h3>{s.name}</h3>
               <p class="c-desc">{s.short}</p>
-              <div class="c-foot"><span>Xem hình mẫu & chi tiết dịch vụ</span></div>
+              <div class="c-foot"><span>Xem chi tiết</span></div>
             </div>
           </a>
         ))}
@@ -54,7 +65,6 @@ const faqs = [
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow">Gửi yêu cầu</span>
           <h2 class="h2">Gửi file nhận báo giá</h2>
           <p>Điền thông tin cơ bản và đính kèm file thiết kế. Chưa có file? Mô tả ý tưởng ở phần ghi chú.</p>
         </div>
@@ -102,8 +112,8 @@ const faqs = [
             <div class="form-title"><i>3</i>Gửi yêu cầu</div>
             <label style="font-size:12px;display:none" aria-hidden="true">Để trống trường này<input id="s-website" tabindex="-1" autocomplete="off" /></label>
             <div class="row">
-              <button type="button" id="btn-upload" class="btn btn--dark">Gửi báo giá kèm file</button>
-              <button type="button" id="btn-mail" class="btn btn--primary">Gửi yêu cầu qua email</button>
+              <button type="button" id="btn-upload" class="btn btn--primary">Gửi báo giá kèm file</button>
+              <button type="button" id="btn-mail" class="btn btn--ghost">Gửi yêu cầu qua email</button>
               <button type="button" id="btn-copy" class="btn btn--ghost">Sao chép nội dung gửi Zalo</button>
             </div>
             <div id="f-status" class="status" hidden role="status"></div>

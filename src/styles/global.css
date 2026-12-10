@@ -138,6 +138,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .94); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--line); }
 .header-inner { max-width: var(--wrap); margin: 0 auto; padding: 12px 24px; display: flex; gap: 20px; align-items: center; justify-content: space-between; }
 .brand { display: flex; gap: 10px; align-items: center; text-decoration: none; color: var(--ink); font-size: 22px; font-weight: 900; letter-spacing: -0.06em; white-space: nowrap; }
+.brand-mark { display: block; flex: none; }
 .brand-domain { font-size: .72em; letter-spacing: -0.02em; color: var(--accent-text); }
 .desktop-nav { display: flex; gap: 2px; align-items: center; }
 .desktop-nav a { padding: 10px 13px; border-radius: 0; border-bottom: 2px solid transparent; text-decoration: none; font-size: 14px; font-weight: 700; color: var(--ink-2); white-space: nowrap; transition: background .15s; }
@@ -436,7 +437,7 @@ button { -webkit-tap-highlight-color: transparent; }
   .wrap { padding: 0 18px; }
   .announcement-inner { justify-content: center; padding: 7px 14px; text-align: center; font-size: 11.5px; }
   .announcement-contact { display: none; }
-  .header-inner { padding: 10px 16px; } .brand { font-size: 20px; } .brand svg { width: 32px; height: 32px; }
+  .header-inner { padding: 10px 16px; } .brand { font-size: 20px; } .brand .brand-mark { width: 32px; height: 32px; }
   .mobile-navigation:not([hidden]) { padding: 10px 16px 24px; }
   .mobile-nav-links { grid-template-columns: 1fr; } .mobile-nav-links a { border-bottom: 1px dashed var(--line-strong); border-radius: 0; }
   .section { padding: 52px 0; } .section--tight { padding: 40px 0; }
@@ -600,14 +601,14 @@ h1,h2,h3,h4 { letter-spacing: -.03em; }
 
 /* Footer logo consistent with site header; compact mobile layout */
 .footer-logo { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-size: 25px; font-weight: 800; letter-spacing: -.045em; line-height: 1; }
-.footer-logo svg { flex: 0 0 38px; }
+.footer-logo .brand-mark { background: var(--white); border-radius: 8px; padding: 3px; }
 .footer-logo-domain { color: var(--accent); }
 @media (max-width: 680px) {
   .new-footer { padding: 28px 16px 0; }
   .footer-inner { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px 14px; padding-bottom: 20px; }
   .footer-brand { grid-column: 1 / -1; gap: 8px; }
   .footer-logo { font-size: 21px; gap: 8px; }
-  .footer-logo svg { width: 32px; height: 32px; flex-basis: 32px; }
+  .footer-logo .brand-mark { width: 32px; height: 32px; }
   .footer-brand p { display: none; }
   .footer-contact { flex-direction: row; flex-wrap: wrap; gap: 7px 14px; margin-top: 2px; }
   .footer-contact a, .footer-hotline, .footer-email { font-size: 12px; font-weight: 500; letter-spacing: 0; }
@@ -828,7 +829,7 @@ h1,h2,h3,h4 { letter-spacing: -.03em; }
   .new-footer .footer-inner { row-gap: 8px; padding-bottom: 34px; }
   .new-footer .footer-brand { padding-bottom: 32px; gap: 16px; }
   .new-footer .footer-logo { font-size: 25px; }
-  .new-footer .footer-logo svg { width: 38px; height: 38px; flex-basis: 38px; }
+  .new-footer .footer-logo .brand-mark { width: 38px; height: 38px; }
   .new-footer .footer-contact { gap: 14px 20px; }
   .new-footer .footer-contact a { font-size: 14px; }
   .new-footer .footer-accordion > summary {
